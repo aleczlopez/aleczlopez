@@ -1,16 +1,20 @@
-## Hi there 👋
+# 👋 Hi, I'm Alecz
 
-<!--
-**aleczlopez/aleczlopez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Backend Engineer** currently based in the Philippines. Currently building at scale for **[GCash](https://www.gcash.com/)**.
 
-Here are some ideas to get you started:
+### 🛠 Tech Stack
+* **Primary:** 🐹 Go
+* **Also proficient in:** ☕ Java, 🐍 Python, 🟦 TypeScript, 🟨 JavaScript
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔭 Currently Exploring
+* **Frontend Development** 🎨
+* **AI Integration** 🤖
+
+### 🧗 Beyond the Code
+* **Climbing:** Obsessed with solving problems on the wall.
+* **Creative:** Photography & videography 📸 + playing instruments 🎸🥁.
+
+---
+> 🔒 *Note: Most of my work is in private enterprise repositories, so my contribution graph may look quiet.*
+
+📫 **Let’s connect:** [\[LinkedIn\] ](https://www.linkedin.com/in/alecz-lopez/)| [\[Email\]](alecz.lawrence@gmail.com)
