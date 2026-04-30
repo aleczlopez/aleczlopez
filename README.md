@@ -9,6 +9,7 @@
 ### 🔭 Currently Exploring
 * **Frontend Development** 🎨
 * **AI Integration** 🤖
+* **Cybersecurity** 🛡️
 
 ### 🧗 Beyond the Code
 * **Climbing:** Obsessed with solving problems on the wall.
